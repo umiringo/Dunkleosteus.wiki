@@ -12,3 +12,9 @@
 产生的逻辑结果为游戏结束（胜利）
 调用到GameContainer.cs的逻辑
 
+###GameContainer
+游戏本体的演出部分。接口为LevelPlayMgr调用。
+```DoWin -> 进入胜利演出
+```胜利演出+点击 -> 进入细节展示
+```显示选单
+
